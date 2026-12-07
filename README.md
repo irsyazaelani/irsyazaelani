@@ -33,39 +33,23 @@
 
 ## Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="left">🎓 Custom LMS & Quiz Platform</h3>
-      <p>Moodle-inspired learning management web app built for <b>Digital Circuits</b> practice, featuring JSON quiz imports, central auth, and live online participant tracking.</p>
-      <p><code>Web App</code> · <code>JSON Engine</code> · <code>Vercel</code></p>
-      <a href="https://github.com/irsyazaelani">View Repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="left">🏠 Kost Wisma Sandika System</h3>
-      <p>Full-stack boarding house management dashboard backed by a <b>15-table PostgreSQL</b> schema, parameterized PHP queries, and an interactive <b>3D room floor plan</b>.</p>
-      <p><code>PHP</code> · <code>PostgreSQL</code> · <code>3D Web</code></p>
-      <a href="https://github.com/irsyazaelani">View Repository →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="left">🛡️ AEGIS-NUSA Architecture</h3>
-      <p>Multi-sensor and machine learning system concept combining physiological signals, computer vision, and embedded hardware for intelligent monitoring.</p>
-      <p><code>Python</code> · <code>IoT</code> · <code>Machine Learning</code></p>
-      <a href="https://github.com/irsyazaelani">View Details →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="left">🤖 AI Agents & MCP Lab</h3>
-      <p>Experiments with agentic workflows, API gateway routing on Linux, browser automation sub-agents, and Model Context Protocol (MCP) tool integrations.</p>
-      <p><code>MCP</code> · <code>AI Agents</code> · <code>Linux</code></p>
-      <a href="https://github.com/irsyazaelani">Explore Lab →</a>
-    </td>
-  </tr>
-</table>
+## Featured Projects
 
-<br />
-
+<div align="center">
+  <a href="https://github.com/irsyazaelani">
+    <img width="49%" src="assets/project-lms.svg" alt="Custom LMS & Quiz Platform" />
+  </a>
+  <a href="https://github.com/irsyazaelani">
+    <img width="49%" src="assets/project-kost.svg" alt="Kost Wisma Sandika System" />
+  </a>
+  <br />
+  <a href="https://github.com/irsyazaelani">
+    <img width="49%" src="assets/project-aegis.svg" alt="AEGIS-NUSA Architecture" />
+  </a>
+  <a href="https://github.com/irsyazaelani">
+    <img width="49%" src="assets/project-mcp.svg" alt="AI Agents & MCP Lab" />
+  </a>
+</div>
 ## Highlights
 
 | | Achievement |

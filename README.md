@@ -95,8 +95,8 @@
 ## GitHub Analytics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=irsyazaelani&show_icons=true&hide_border=true&count_private=true&bg_color=0D1117&title_color=2DD4BF&icon_color=818CF8&text_color=C9D1D9&ring_color=2DD4BF&border_radius=12" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=irsyazaelani&layout=compact&hide_border=true&langs_count=6&bg_color=0D1117&title_color=2DD4BF&text_color=C9D1D9&border_radius=12" alt="Top Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=irsyazaelani&show_icons=true&hide_border=true&count_private=true&bg_color=0D1117&title_color=2DD4BF&icon_color=818CF8&text_color=C9D1D9&ring_color=2DD4BF&border_radius=12" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=irsyazaelani&layout=compact&hide_border=true&langs_count=6&bg_color=0D1117&title_color=2DD4BF&text_color=C9D1D9&border_radius=12" alt="Top Languages" />
 </div>
 
 <div align="center">

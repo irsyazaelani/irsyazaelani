@@ -33,8 +33,6 @@
 
 ## Featured Projects
 
-## Featured Projects
-
 <div align="center">
   <a href="https://github.com/irsyazaelani">
     <img width="49%" src="assets/project-lms.svg" alt="Custom LMS & Quiz Platform" />

@@ -31,22 +31,6 @@
 
 <br />
 
-
-<div align="center">
-  <a href="https://github.com/irsyazaelani">
-    <img width="49%" src="assets/project-lms.svg" alt="Custom LMS & Quiz Platform" />
-  </a>
-  <a href="https://github.com/irsyazaelani">
-    <img width="49%" src="assets/project-kost.svg" alt="Kost Wisma Sandika System" />
-  </a>
-  <br />
-  <a href="https://github.com/irsyazaelani">
-    <img width="49%" src="assets/project-aegis.svg" alt="AEGIS-NUSA Architecture" />
-  </a>
-  <a href="https://github.com/irsyazaelani">
-    <img width="49%" src="assets/project-mcp.svg" alt="AI Agents & MCP Lab" />
-  </a>
-</div>
 ## Highlights
 
 | | Achievement |

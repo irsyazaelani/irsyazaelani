@@ -31,7 +31,6 @@
 
 <br />
 
-## Featured Projects
 
 <div align="center">
   <a href="https://github.com/irsyazaelani">
@@ -102,7 +101,6 @@
     <img alt="Contribution snake" src="https://raw.githubusercontent.com/irsyazaelani/irsyazaelani/output/github-snake-dark.svg" />
   </picture>
 </div>
-
 <br />
 
 ## Connect

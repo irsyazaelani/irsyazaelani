@@ -84,14 +84,6 @@
   <img width="100%" src="https://streak-stats.demolab.com/?user=irsyazaelani&hide_border=true&background=0D1117&ring=2DD4BF&fire=818CF8&currStreakLabel=2DD4BF&currStreakNum=C9D1D9&sideLabels=C9D1D9&sideNums=C9D1D9&dates=8B949E&border_radius=12" alt="GitHub Streak" />
 </div>
 
-<br />
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=irsyazaelani&bg_color=0D1117&color=2DD4BF&line=818CF8&point=FFFFFF&area=true&area_color=818CF8&hide_border=true&radius=12" alt="Activity Graph" />
-</div>
-
-<br />
-
 ## Contribution Snake
 
 <div align="center">

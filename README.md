@@ -16,9 +16,31 @@
   <img src="https://img.shields.io/badge/IPB%20University-Computer%20Science-0D1117?style=flat-square&labelColor=4F46E5" alt="IPB University" />
 </p>
 
-<!-- ============ ANIMATED TERMINAL ============ -->
+<!-- ============ PROFILE: portrait, info, languages, contributions ============ -->
 <div align="center">
-  <img src="./assets/terminal.svg" width="840" alt="Terminal intro" />
+  <img width="100%" src="./assets/profile-top.svg" alt="Profile overview: info, top languages and contribution graph" />
+</div>
+
+<br />
+
+## Tech Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,py,java,scala,postgres,mongodb,arduino,git,github,vercel,vscode,linux&perline=8&theme=dark" alt="Tech stack" />
+</div>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ESP32-0D1117?style=flat-square&logo=espressif&logoColor=2DD4BF" alt="ESP32" />
+  <img src="https://img.shields.io/badge/MCP%20%26%20AI%20Agents-0D1117?style=flat-square&logo=openai&logoColor=818CF8" alt="MCP & AI Agents" />
+  <img src="https://img.shields.io/badge/DBeaver-0D1117?style=flat-square&logo=dbeaver&logoColor=2DD4BF" alt="DBeaver" />
+  <img src="https://img.shields.io/badge/Functional%20Scala%203-0D1117?style=flat-square&logo=scala&logoColor=818CF8" alt="Scala 3" />
+</p>
+
+<br />
+
+<!-- ============ ABOUT CARDS & ALL LANGUAGES ============ -->
+<div align="center">
+  <img width="100%" src="./assets/profile-bottom.svg" alt="About, current focus and languages across repositories" />
 </div>
 
 <br />
@@ -42,48 +64,23 @@
 
 <br />
 
-## Tech Stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,py,java,scala,postgres,mongodb,arduino,git,github,vercel,vscode,linux&perline=8&theme=dark" alt="Tech stack" />
-</div>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/ESP32-0D1117?style=flat-square&logo=espressif&logoColor=2DD4BF" alt="ESP32" />
-  <img src="https://img.shields.io/badge/MCP%20%26%20AI%20Agents-0D1117?style=flat-square&logo=openai&logoColor=818CF8" alt="MCP & AI Agents" />
-  <img src="https://img.shields.io/badge/DBeaver-0D1117?style=flat-square&logo=dbeaver&logoColor=2DD4BF" alt="DBeaver" />
-  <img src="https://img.shields.io/badge/Functional%20Scala%203-0D1117?style=flat-square&logo=scala&logoColor=818CF8" alt="Scala 3" />
-</p>
-
-<br />
-
-## GitHub Analytics
-
-<div align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=irsyazaelani&show_icons=true&hide_border=true&count_private=true&bg_color=0D1117&title_color=2DD4BF&icon_color=818CF8&text_color=C9D1D9&ring_color=2DD4BF&border_radius=12" alt="GitHub Stats" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=irsyazaelani&layout=compact&hide_border=true&langs_count=6&bg_color=0D1117&title_color=2DD4BF&text_color=C9D1D9&border_radius=12" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img width="100%" src="https://streak-stats.demolab.com/?user=irsyazaelani&hide_border=true&background=0D1117&ring=2DD4BF&fire=818CF8&currStreakLabel=2DD4BF&currStreakNum=C9D1D9&sideLabels=C9D1D9&sideNums=C9D1D9&dates=8B949E&border_radius=12" alt="GitHub Streak" />
-</div>
-
 ## Contribution Snake
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/irsyazaelani/irsyazaelani/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/irsyazaelani/irsyazaelani/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/irsyazaelani/irsyazaelani/output/github-snake.svg" />
     <img alt="Contribution snake" src="https://raw.githubusercontent.com/irsyazaelani/irsyazaelani/output/github-snake-dark.svg" />
   </picture>
 </div>
+
 <br />
 
 ## Connect
 
 <div align="center">
   <a href="https://instagram.com/irsyazaelani"><img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
-  <a href="www.linkedin.com/in/muhammad-irsya-zaelani"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/muhammad-irsya-zaelani"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
   <a href="mailto:irsyazaelani@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
 </div>
 
